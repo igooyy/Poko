@@ -1,0 +1,6 @@
+{
+  "name": "Poko",
+  "description": "Aplikasi dompet digital dan bank demo yang ramah untuk anak muda Indonesia dengan maskot Poko.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
